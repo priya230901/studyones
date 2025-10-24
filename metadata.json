@@ -1,0 +1,5 @@
+{
+  "name": "StudyOne",
+  "description": "StudyOne is an interactive AI-powered tutor that provides personalized explanations and answers to student questions in real-time. This application showcases a responsive chat interface built with React and Tailwind CSS, leveraging the Gemini API for conversational AI.",
+  "requestFramePermissions": []
+}
